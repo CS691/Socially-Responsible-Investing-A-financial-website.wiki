@@ -7,14 +7,16 @@ Initially team members had different ideas to work on, after a weekly standup ca
 Once the SRI project was finalized by team, we identified highest priority items to work on and put measurable goals on those items so they can be completed on time and it was done using Jira.
 
 Project Credits 
-Team Leader Jephthe Louis-Jacques - U00563103
+Team Leader Jephthe Louis-Jacques BC- U00563103
 ![louis jepthe](https://user-images.githubusercontent.com/100858148/159814955-92fba67b-5210-4308-aa1b-5aa95adfc538.jpg)
 
 Team Memeber Harshal Patil - U01825722
 ![harshal updated](https://user-images.githubusercontent.com/100858148/159815442-0188c638-5a33-49e5-a7cb-ae8bc6be51bc.jpg)
 
-Team Member Naga Nimmakayala -U01823114
-![kiran picture](https://user-images.githubusercontent.com/100858148/159815612-8a99e176-2f4d-4084-8861-4353c0c58c3a.jpg)
+Team Member Naga Sai Kiran Nimmakayala -U01823114
+
+![kiran hero](https://user-images.githubusercontent.com/100858148/160002945-f4a0ddcd-c6dd-42c5-b8b5-8a5307ab4420.jpeg)
+
 
 Team Member Farhan Pasha Mohammed-  U01819625
 
@@ -23,8 +25,10 @@ Team Member Farhan Pasha Mohammed-  U01819625
 
 Team Member Samarth Yadav - U01815170
 
+![samar baigan](https://user-images.githubusercontent.com/100858148/160002849-5777da95-9252-453a-b668-d5298dd855c3.jpeg)
 
-![samarth](https://user-images.githubusercontent.com/100858148/159816153-0a08fbd0-1f97-4789-80ed-c0a6b32ca8f7.jpg)
 
 
 Team Member Kush Shah - U01788010
+
+![kush](https://user-images.githubusercontent.com/100858148/160002710-dd70c557-f76b-467b-9c45-22982188bbbb.jpeg)
