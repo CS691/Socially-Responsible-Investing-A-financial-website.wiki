@@ -7,7 +7,7 @@ Initially team members had different ideas to work on, after a weekly standup ca
 Once the SRI project was finalized by team, we identified highest priority items to work on and put measurable goals on those items so they can be completed on time and it was done using Jira.
 
 Project Credits 
-Team Leader Jephthe Louis-Jacques BC- U00563103
+Team Leader Jephthe Louis-Jacques - U00563103
 ![louis jepthe](https://user-images.githubusercontent.com/100858148/159814955-92fba67b-5210-4308-aa1b-5aa95adfc538.jpg)
 
 Team Memeber Harshal Patil - U01825722
