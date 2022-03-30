@@ -11,7 +11,8 @@ Team Leader Jephthe Louis-Jacques - U00563103
 ![](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/louis%20Jepthe.jpg)
 
 Team Memeber Harshal Patil - U01825722
-![](Team members/harshal.jpeg)
+
+![](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/harshal.jpeg)
 Team Member Naga Sai Kiran Nimmakayala -U01823114
 
 ![kiran hero](https://user-images.githubusercontent.com/100858148/160002945-f4a0ddcd-c6dd-42c5-b8b5-8a5307ab4420.jpeg)
