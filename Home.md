@@ -15,14 +15,10 @@ Team Memeber Harshal Patil - U01825722
 ![](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/harshal.jpeg)
 Team Member Naga Sai Kiran Nimmakayala -U01823114
 
-![kiran hero](https://user-images.githubusercontent.com/100858148/160002945-f4a0ddcd-c6dd-42c5-b8b5-8a5307ab4420.jpeg)
-
+![](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/Naga%20sai%20kiran.jpeg)
 
 Team Member Farhan Pasha Mohammed-  U01819625
-
-
-![farhan picture](https://user-images.githubusercontent.com/100858148/159815915-865b5f0a-5aa5-411b-b2e8-01a38d813faf.jpg)
-
+![](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/Mohammed%20Farhan.HEIC)
 Team Member Samarth Yadav - U01815170
 
 ![samar baigan](https://user-images.githubusercontent.com/100858148/160002849-5777da95-9252-453a-b668-d5298dd855c3.jpeg)
