@@ -8,9 +8,10 @@ Once the SRI project was finalized by team, we identified highest priority items
 
 Project Credits 
 Team Leader Jephthe Louis-Jacques - U00563103
-![louis jepthe](https://user-images.githubusercontent.com/100858148/159814955-92fba67b-5210-4308-aa1b-5aa95adfc538.jpg)
+https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/louis%20Jepthe.jpg
 
 Team Memeber Harshal Patil - U01825722
+
 ![harshal updated](https://user-images.githubusercontent.com/100858148/159815442-0188c638-5a33-49e5-a7cb-ae8bc6be51bc.jpg)
 
 Team Member Naga Sai Kiran Nimmakayala -U01823114
