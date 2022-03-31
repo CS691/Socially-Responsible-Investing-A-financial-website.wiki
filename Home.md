@@ -22,7 +22,7 @@ Team Member Naga Sai Kiran Nimmakayala -U01823114<br>
 
 Team Member Farhan Pasha Mohammed-  U01819625<br>
 
-<img src="https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/Mohammed%20Farhan.HEIC" width="250" /><br>
+<img src="https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Team%20members/farhan.jpg" width="250" /><br>
 
 Team Member Samarth Yadav - U01815170<br>
 
@@ -31,4 +31,9 @@ Team Member Samarth Yadav - U01815170<br>
 Team Member Kush Shah - U01788010<br>
 
 <img src="https://user-images.githubusercontent.com/100858148/160002710-dd70c557-f76b-467b-9c45-22982188bbbb.jpeg" width="250" /><br>
+<br>
+<br>
+***
+## Deliverable 1
+[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pptx)
 
