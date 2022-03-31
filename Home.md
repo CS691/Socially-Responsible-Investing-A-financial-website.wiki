@@ -37,4 +37,10 @@ Team Member Kush Shah - U01788010<br>
 ## Deliverable 1
 [Deliverable 1 PowerPoint Presentation ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%201/SCI%20Website%20Deliverable%201..pptx)<br>
 
-[Deliverable 1 Video](https://www.youtube.com/watch?v=I6KRqbbXcF0)
+[Deliverable 1 Video](https://www.youtube.com/watch?v=I6KRqbbXcF0)<br>
+
+***
+## Deliverable 2
+[Deliverable 2 PowerPoint Presentation ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%202/SCI%20Website%20Deliverable%202..pptx)<br>
+
+[Deliverable 2 Video](https://www.youtube.com/watch?v=eNii8QEMYF8)<br>
