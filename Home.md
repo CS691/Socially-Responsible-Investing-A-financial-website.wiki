@@ -35,5 +35,6 @@ Team Member Kush Shah - U01788010<br>
 <br>
 ***
 ## Deliverable 1
-[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/anku518/Squander/blob/main/ProjectDocs/Sprint%201/Deliverable_1.pptx)
+[Deliverable 1 PowerPoint Presentation ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%201/SCI%20Website%20Deliverable%201..pptx)<br>
 
+[Deliverable 1 Video](https://www.youtube.com/watch?v=I6KRqbbXcF0)
