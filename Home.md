@@ -44,7 +44,7 @@ Project Credits <br>
 ## Deliverable 4
 [Deliverable 4 PowerPoint Presentation ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%204/SCI%20Website%20Deliverable%204%20Presentation..pdf)<br>
 
-[Deliverable 2 Video](https://youtu.be/eBbuQgP26Rs)<br>
+[Deliverable 4 Video](https://youtu.be/eBbuQgP26Rs)<br>
 
 ***
 ## Documents
