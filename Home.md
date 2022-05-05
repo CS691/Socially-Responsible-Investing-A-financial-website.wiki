@@ -38,13 +38,13 @@ Project Credits <br>
 
 ***
 ## Deliverable 3
-[SRI Technical Paper.pdf](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%203/Socially%20responsble%20Investing-%20Technical%20Paper.pdf)<br>
+[SRI Technical Paper.pdf](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%203/Socially%20responsble%20Investing-%20Technical%20Paper%20.pdf)<br>
 
 ***
 ## Deliverable 4
 [Deliverable 4 PowerPoint Presentation ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%204/SCI%20Website%20Deliverable%204%20Presentation.pdf)<br>
 
-[Deliverable 2 Video](https://www.youtube.com/watch?v=eNii8QEMYF8)<br>
+[Deliverable 2 Video](https://youtu.be/eBbuQgP26Rs)<br>
 
 ***
 ## Documents
