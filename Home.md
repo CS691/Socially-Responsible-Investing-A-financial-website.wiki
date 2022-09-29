@@ -1,4 +1,4 @@
-# SOCIALLY RESPONSIBLE INVESTING-SRI-Website CS691 Pace University NYC
+# SOCIALLY RESPONSIBLE INVESTING-SRI-Website CS691/CS692 Pace University NYC
 We are providing socially conscious millennial investors (SCI) a free tool to review current companies' stock prices in comparison to the respective company's overall 'Socially Responsible' ratings.  This free tool will provide the social responsibility rating of the company along with the most recent available articles written about the company as part of diligence when researching.  The site will also partner with third platforms to allow SCIs to create an account and begin investing in the company of their choice. An investor site is supposed to provide the most accurate data about the company that an investor is looking forward to investing in, how well the company is doing in the current market is it making a profit or is in a loss.
 As we planned the project, realized managing micro-task is important, and excel schedules were not good enough so we used JIRA.
 Working with JIRA made us realize there's a tight timeline to accomplish the project and every week is important. 
