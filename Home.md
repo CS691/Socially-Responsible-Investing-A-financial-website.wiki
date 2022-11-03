@@ -54,9 +54,9 @@ Project Credits <br>
 
 ***
 ## Deliverable 6
-[Deliverable 6 PowerPoint Presentation ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%205/Presentation%205.pdf)<br>
+[Deliverable 6 PowerPoint Presentation ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%206/Deliverable%206%20%20presentation.pdf)<br>
 
-[Deliverable 6 Video](https://youtu.be/u9BZ7yGMYNM)<br>
+[Deliverable 6 Video](https://youtu.be/xUcjrb1cEDU)<br>
 
 ***
 ## Documents
