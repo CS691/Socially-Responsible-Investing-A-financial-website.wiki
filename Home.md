@@ -56,6 +56,9 @@ Project Credits <br>
 ## Deliverable 6
 [Deliverable 6 PowerPoint Presentation ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%206/Deliverable%206%20%20presentation.pdf)<br>
 
+[Deliverable 6 PowerPoint Presentation as PPT ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%206/Deliverable%206%20%20presentation.pdf)<br>
+
+
 [Deliverable 6 Video](https://youtu.be/xUcjrb1cEDU)<br>
 
 [SRI Technical Paper.pdf](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%206/Technical%20paper.pdf)<br>
