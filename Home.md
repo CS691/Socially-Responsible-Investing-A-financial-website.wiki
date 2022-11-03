@@ -58,7 +58,7 @@ Project Credits <br>
 
 [Deliverable 6 Video](https://youtu.be/xUcjrb1cEDU)<br>
 
-[SRI Technical Paper.pdf](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%203/Socially%20responsble%20Investing-%20Technical%20Paper%20.pdf)<br>
+[SRI Technical Paper.pdf](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%206/Technical%20paper.pdf)<br>
 
 ***
 ## Documents
