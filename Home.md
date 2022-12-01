@@ -71,6 +71,7 @@ Project Credits <br>
 
 
 [Deliverable 7 Video](https://youtu.be/Z5HRIJB7roE)<br>
+
 [Deliverable 7 Demo](https://youtu.be/1NoK0KyK1KM)<br>
 
 [SRI Technical Paper.pdf](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%207/Socially%20responsble%20Investing-%20Technical%20Paper%20update.pdf)<br>
