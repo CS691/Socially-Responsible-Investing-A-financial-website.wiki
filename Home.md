@@ -9,7 +9,7 @@ Once the SRI project was finalized by the team, we identified the highest priori
 Project Credits <br>
 <table style="border:solid;width: 100%">
   <tr>
-    <td align="center"><img src="https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/louis%20Jepthe.jpg" width="250" /><br> Jephthe Louis-Jacques<br><a href="#">jl83643p@pace.edu</a></td>
+    <td align="center"><img src="https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/louis%20Jepthe.jpg" width="250" height='250' /><br> Jephthe Louis-Jacques<br><a href="#">jl83643p@pace.edu</a></td>
     <td align="center"><img src="https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/6b362cdd21c9f2c29133caddaf458b521a39c838/Team%20members/harshal.jpeg" width="250" /><br> Harshal Patil<br><a href="#">hp55851@pace.edu</a></td>
     <td align="center"><img src="https://user-images.githubusercontent.com/100858148/160002849-5777da95-9252-453a-b668-d5298dd855c3.jpeg" width="250" /><br> Samarth Yadav <br><a href="#">sy72960n@pace.edu</a></td>
   </tr>
