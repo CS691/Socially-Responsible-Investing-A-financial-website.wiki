@@ -3,8 +3,8 @@ We are providing socially conscious millennial investors (SCI) a free tool to re
 As we planned the project, realized managing micro-task is important, and excel schedules were not good enough so we used JIRA.
 Working with JIRA made us realize there's a tight timeline to accomplish the project and every week is important. 
 We realize we were limited with the scope of the project since we didn't have experience with various technologies.
-Initially, team members had different ideas to work on, after a weekly standup call we decided to gather more information and get more insights about our ideas. Discussed/identified roadblocks in our ideas, and finalized the project (SRI). 
-Once the SRI project was finalized by the team, we identified the highest priority items to work on and put measurable goals on those items so they can be completed on time and it was done using Jira.
+Initially, team members had different ideas to work on, after a weekly standup call we decided to gather more information and get more insights about our ideas. Discussed/identified roadblocks in our ideas, and finalized the project (DOSRI). 
+Once the DOSRI project was finalized by the team, we identified the highest priority items to work on and put measurable goals on those items so they can be completed on time and it was done using Jira.
 
 Project Credits <br>
 <table style="border:solid;width: 100%">
