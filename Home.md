@@ -74,12 +74,22 @@ Project Credits <br>
 
 [Deliverable 7 Demo](https://youtu.be/1NoK0KyK1KM)<br>
 
-[SRI Technical Paper.pdf](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%207/Socially%20responsble%20Investing-%20Technical%20Paper%20update.pdf)<br>
-
 ***
+## Deliverable 8
+[Deliverable 8 PDF ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%208/Deliverable%208.pdf)<br>
+
+[Deliverable 8 PowerPoint Presentation ](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%208/Deliverable%208.pptx)<br>
+
+
+[Deliverable 8 Video](https://youtu.be/JmjWTSaIdck)<br>
+
+[SRI Technical Paper.pdf](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%208/Technical%20Paper%20Final.pdf)<br>
+***
+
 ## Documents
-[User Manual](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%204/SRI%20User%20Manual.pdf)<br>
-[Installation Manual](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%204/SRI%20Installation%20Manual%20.pdf)<br>
+[User Manual](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%208/SRI%20User%20Manual.pdf)<br>
+[Installation Manual](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%208/SRI%20Installation%20Manual%20Final.pdf)<br>
+[Final Demo](https://youtu.be/zGfyHNm7rD4)<br>
 
 
 
