@@ -88,7 +88,9 @@ Project Credits <br>
 
 ## Documents
 [User Manual](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%208/SRI%20User%20Manual.pdf)<br>
+
 [Installation Manual](https://github.com/CS691/Socially-Responsible-Investing-A-financial-website/blob/main/Deliverable%208/SRI%20Installation%20Manual%20Final.pdf)<br>
+
 [Final Demo](https://youtu.be/zGfyHNm7rD4)<br>
 
 
